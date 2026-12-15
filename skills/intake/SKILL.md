@@ -59,6 +59,9 @@ Then:
 - Apply carry-forward per `skills/evidence-ledger`: evidence, conflicts, gaps and judgment calls carry; findings, rulings and the prior assessment do not; evidence older than 90 days is re-verified; score history carries whole.
 - Update `brief.md`: append a "Round N answers" section and the new trigger.
 
+## Tethered rounds
+If `brief.md` carries a `## Tether` block (a Ledger venture convened the council on one of its nodes), read `skills/tether` before anything else: it governs what context is copied in, keeps vault material local, and shapes the return.
+
 ## Confidentiality
 Documents and facts supplied for one effort are stored in that effort's folder and are never read during another effort's round. If a supplied document contains personal identifiers, note it in the index and instruct personas to use aggregate figures only. Benches may add rules of their own.
 

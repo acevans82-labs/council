@@ -39,6 +39,7 @@ One request is certain: a bench shared by a team, several people working the sam
 **Open:** whether a cloud routine for a shared bench runs on one person's account or the organization's.
 
 ## 4. The suite talking to itself (BDLC and NDLC)
+**Council side shipped in 1.4.0** (`skills/tether`): context proposal and override, vault material kept local, evidence return. The Ledger side ships in the Ledger 2.0. Not yet proven end to end.
 `docs/suite-integration.md` is the contract. Wire it: "convene the council on A-07" from a BDLC session writes the brief, runs or fires the convening at a chosen depth, and copies the assessment's findings back into the assumptions register as evidence, never as a verdict. Align BDLC's six Board seats with the council's charters by the mapping table so improvements flow both ways on purpose. NDLC gets a documented hand-carry only. Total Recall later: the context folder read from it, assessments written back to it as memories.
 **Done:** a BDLC escalation resolved by a council round with the register row citing council IDs.
 

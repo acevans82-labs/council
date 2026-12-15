@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0 - 2026-12-15
+- **The Ledger tether.** A venture run by the Ledger (BDLC renamed in its 2.0) can convene the council on any node of its plan. A brief with a `## Tether` block makes the round tethered (`skills/tether`): the council proposes which venture context to include and exclude from what the launching person can see, obeys "ignore" and "include" instructions, runs locally only when vault material is involved and writes its outputs into that vault, and returns findings as evidence for the venture's assumptions register with ledger IDs, never as a verdict. Intake reads the tether skill first when the block is present. Why: the two products are separate and each works alone, but a venture's hardest questions belong in a council round, and a private vault must never leak into a shared workspace.
+- `docs/suite-integration.md` now says wired (council side) and names the Ledger. ROADMAP item 4 notes what shipped. No workspace change is needed; rounds without a Tether block behave exactly as before.
+
 ## 1.3.2 — 2026-10-25
 - **The dashboard is published as a page, every time.** Every round close, and every consult that builds a dashboard, now delivers the dashboard twice: as a published claude.ai page (a link in the reply and in the pull request) and as the HTML file. `build_dashboard.py --artifact` writes the page version with a specific title ("Acme Round 2 Ledger") and a layout that fits a phone. Before anything is published, it lists personal emails and phone numbers for review, and `--redact` removes them. In the cloud, where publishing is not available, the local thread publishes the page when the round lands. Why: the page opens anywhere with one tap, and the file stays as the record.
 - The dashboard fits phone width (narrow-screen layout for the header and the numbers strip).
