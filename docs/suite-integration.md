@@ -1,6 +1,6 @@
-# The council in the suite: NDLC, BDLC, Council, Total Recall
+# The council in the suite: NDLC, the Ledger, Council, Total Recall
 
-Status: **planned, not wired.** This file is the contract the council will honor when the handoffs are built. Nothing in it changes how the council runs today. It mirrors BDLC's `references/ndlc-integration.md` in shape.
+Status: **the Ledger tether is wired on the council side in 1.4.0** (`skills/tether`). BDLC was renamed the Ledger in its 2.0; where this file says BDLC it means the Ledger. Each product works alone and each detects the other. The rest of this file is the contract.
 
 ## Which framework
 - **NDLC** builds software: discovery, phases, epics, a critic that gates code, a builder, hardening, acceptance. One repo per product.
@@ -10,8 +10,8 @@ Status: **planned, not wired.** This file is the contract the council will honor
 
 Rule of thumb: if the question is "is this plan ready", it is NDLC's or BDLC's critic. If the question is "what is true, how sure are we, and what would change it", it is the council.
 
-## The one touch point with BDLC (planned)
-A BDLC venture may **convene the council** from exactly two places:
+## Touch points with the Ledger
+In the Ledger 2.0 a venture may convene the council on **any node** of its plan (a goal, bet, project, milestone, scenario), not only the two places below; the brief carries a `## Tether` block and `skills/tether` governs context, vault material and the return. The two original touch points remain:
 1. **An escalated assumption.** `bdlc-critic` Check 2 escalates what `bdlc-validate` could not settle (REFUTED with a canon-level fix, or UNTESTABLE). The mentor may send it to the council instead of, or before, a field test.
 2. **A Research epic** larger than an afternoon of desk work.
 
@@ -19,7 +19,7 @@ The handoff is a brief, like the Build-epic brief to NDLC: the question, the ass
 
 The return is **evidence, never a verdict**: the council's assessment and ledger IDs land in `docs/canon/assumptions.md` as the evidence column of the assumption rows, and in `docs/validation/` as a dated report. The BDLC critic reads them on its next pass and decides. The council never sets a BDLC state, never writes a critic pass, never touches Notion.
 
-Mechanics when built: a `convene the council on A-07` phrase in a BDLC session writes the brief into the council repo's effort folder (or the venture repo's own `council/` folder if the two live together), runs or fires the convening, and copies the result back. Until then, the mentor does this by hand: paste the brief as the effort's intake, run the round, paste the assessment's findings into the register.
+Mechanics (1.4.0): a `convene the council on A-07` phrase in a BDLC session writes the brief into the council repo's effort folder (or the venture repo's own `council/` folder if the two live together), runs or fires the convening, and copies the result back. Until then, the mentor does this by hand: paste the brief as the effort's intake, run the round, paste the assessment's findings into the register.
 
 ## Persona alignment (planned)
 BDLC's Board has six named seats. They map onto council personas; when one side improves a charter the other is updated on purpose, not by accident.
@@ -43,4 +43,4 @@ When Total Recall exists, two flows: the council reads a bench's `context/` from
 
 ## What stays true regardless
 - Each framework keeps its own repo, plugin and conventions. Shared ideas (chips, thread naming, doctors, cloud routines, plain-English references) are copied with attribution, not imported.
-- The council stays public and dependency-free; the integrations live on the private side (BDLC) and call into it.
+- The council stays dependency-free; the integrations live on the Ledger's side and call into it. A tethered round with vault material runs locally only (`skills/tether`).
