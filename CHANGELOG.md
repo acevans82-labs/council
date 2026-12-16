@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.1 - 2026-12-16
+- **The plugin installs again.** `.claude-plugin/plugin.json` no longer names the `agents`, `commands` and `skills` folders; current Claude Code rejects a folder path for `agents` ("must end with .md") and finds all three folders at the plugin root on its own. Why: `claude plugin install council@council` failed on a fresh machine, which blocked anyone installing the slash commands. Nothing else changed; benches and ledgers need nothing.
+
 ## 1.4.0 - 2026-12-15
 - **The Ledger tether.** A venture run by the Ledger (BDLC renamed in its 2.0) can convene the council on any node of its plan. A brief with a `## Tether` block makes the round tethered (`skills/tether`): the council proposes which venture context to include and exclude from what the launching person can see, obeys "ignore" and "include" instructions, runs locally only when vault material is involved and writes its outputs into that vault, and returns findings as evidence for the venture's assumptions register with ledger IDs, never as a verdict. Intake reads the tether skill first when the block is present. Why: the two products are separate and each works alone, but a venture's hardest questions belong in a council round, and a private vault must never leak into a shared workspace.
 - `docs/suite-integration.md` now says wired (council side) and names the Ledger. ROADMAP item 4 notes what shipped. No workspace change is needed; rounds without a Tether block behave exactly as before.
